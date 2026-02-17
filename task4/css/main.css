@@ -1,0 +1,33 @@
+body {
+    width: 100vw;
+    overflow-x: hidden;
+    background: rgb(88, 88, 194);
+}
+
+.coordinates {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    /* Стекломорфный дизайн */
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 20px;
+    padding: 40px 80px;
+
+    /* Текст */
+    color: white;
+    font-size: 4rem;
+    font-weight: bold;
+    text-shadow: 0 0 20px rgba(0, 255, 255, 0.5);
+    letter-spacing: 5px;
+
+    /* Тень */
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+
+    /* Анимация */
+    transition: all 0.1s ease;
+}
